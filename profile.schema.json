@@ -1,0 +1,714 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GitHub profile",
+  "type": "object",
+  "required": [
+    "user",
+    "sections"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "$comment": {
+      "type": "string"
+    },
+    "user": {
+      "type": "string",
+      "description": "GitHub username"
+    },
+    "theme": {
+      "type": "object",
+      "properties": {
+        "accent": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        }
+      }
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "type"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$",
+            "description": "Unique; also the image file name"
+          },
+          "type": {
+            "enum": [
+              "header",
+              "typing",
+              "badges",
+              "keyvalue",
+              "projects",
+              "list",
+              "grid",
+              "chips",
+              "stats",
+              "contact",
+              "footer",
+              "image",
+              "raw"
+            ]
+          },
+          "show": {
+            "type": "boolean",
+            "description": "false hides it (default true)"
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "header"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "name",
+                "tagline"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "tagline": {
+                  "type": "string"
+                },
+                "greeting": {
+                  "type": "string"
+                },
+                "status": {
+                  "type": "string",
+                  "description": "Pill with a live dot; omit to hide"
+                },
+                "chips": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "href": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "typing"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "lines"
+              ],
+              "properties": {
+                "lines": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "font": {
+                  "type": "string"
+                },
+                "color": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "badges"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "items"
+              ],
+              "properties": {
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "show": {
+                        "type": "boolean",
+                        "description": "false hides it (default true)"
+                      },
+                      "label": {
+                        "type": "string"
+                      },
+                      "logo": {
+                        "type": "string",
+                        "description": "simple-icons slug, e.g. linkedin"
+                      },
+                      "href": {
+                        "type": "string"
+                      },
+                      "primary": {
+                        "type": "boolean"
+                      },
+                      "image": {
+                        "type": "string",
+                        "description": "Use a ready-made badge image instead of label/logo"
+                      },
+                      "alt": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "keyvalue"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "title",
+                "rows"
+              ],
+              "properties": {
+                "label": {
+                  "type": "string",
+                  "description": "Small caps label after the section number"
+                },
+                "title": {
+                  "type": "string",
+                  "description": "White part of the title"
+                },
+                "titleTail": {
+                  "type": "string",
+                  "description": "Grey part of the title, usually starting with a space"
+                },
+                "file": {
+                  "type": "string"
+                },
+                "rows": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "key",
+                      "value"
+                    ],
+                    "properties": {
+                      "key": {
+                        "type": "string"
+                      },
+                      "value": {
+                        "type": "string"
+                      },
+                      "highlight": {
+                        "type": "boolean"
+                      }
+                    }
+                  }
+                },
+                "lists": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "title",
+                      "items"
+                    ],
+                    "properties": {
+                      "title": {
+                        "type": "string"
+                      },
+                      "items": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "projects"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "title",
+                "items"
+              ],
+              "properties": {
+                "label": {
+                  "type": "string",
+                  "description": "Small caps label after the section number"
+                },
+                "title": {
+                  "type": "string",
+                  "description": "White part of the title"
+                },
+                "titleTail": {
+                  "type": "string",
+                  "description": "Grey part of the title, usually starting with a space"
+                },
+                "allReposLink": {
+                  "type": "boolean"
+                },
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "repo",
+                      "title",
+                      "blurb"
+                    ],
+                    "properties": {
+                      "show": {
+                        "type": "boolean",
+                        "description": "false hides it (default true)"
+                      },
+                      "repo": {
+                        "type": "string"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "type": "string"
+                      },
+                      "blurb": {
+                        "type": "string",
+                        "description": "Keep under ~250 characters"
+                      },
+                      "chips": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "preview": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        },
+                        "maxItems": 4,
+                        "description": "Terminal lines; 'left|right' right-aligns; start the first with ❯"
+                      },
+                      "url": {
+                        "type": "string",
+                        "description": "Link instead of the repo"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "list"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "title",
+                "items"
+              ],
+              "properties": {
+                "label": {
+                  "type": "string",
+                  "description": "Small caps label after the section number"
+                },
+                "title": {
+                  "type": "string",
+                  "description": "White part of the title"
+                },
+                "titleTail": {
+                  "type": "string",
+                  "description": "Grey part of the title, usually starting with a space"
+                },
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "title"
+                    ],
+                    "properties": {
+                      "show": {
+                        "type": "boolean",
+                        "description": "false hides it (default true)"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "body": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "grid"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "title",
+                "items"
+              ],
+              "properties": {
+                "label": {
+                  "type": "string",
+                  "description": "Small caps label after the section number"
+                },
+                "title": {
+                  "type": "string",
+                  "description": "White part of the title"
+                },
+                "titleTail": {
+                  "type": "string",
+                  "description": "Grey part of the title, usually starting with a space"
+                },
+                "columns": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 4
+                },
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "title"
+                    ],
+                    "properties": {
+                      "title": {
+                        "type": "string"
+                      },
+                      "sub": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "chips"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "title",
+                "groups"
+              ],
+              "properties": {
+                "label": {
+                  "type": "string",
+                  "description": "Small caps label after the section number"
+                },
+                "title": {
+                  "type": "string",
+                  "description": "White part of the title"
+                },
+                "titleTail": {
+                  "type": "string",
+                  "description": "Grey part of the title, usually starting with a space"
+                },
+                "groups": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "label",
+                      "items"
+                    ],
+                    "properties": {
+                      "label": {
+                        "type": "string"
+                      },
+                      "items": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "stats"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "title",
+                "cards"
+              ],
+              "properties": {
+                "label": {
+                  "type": "string",
+                  "description": "Small caps label after the section number"
+                },
+                "title": {
+                  "type": "string",
+                  "description": "White part of the title"
+                },
+                "titleTail": {
+                  "type": "string",
+                  "description": "Grey part of the title, usually starting with a space"
+                },
+                "caption": {
+                  "type": "string"
+                },
+                "cards": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "src"
+                    ],
+                    "properties": {
+                      "show": {
+                        "type": "boolean",
+                        "description": "false hides it (default true)"
+                      },
+                      "src": {
+                        "type": "string"
+                      },
+                      "alt": {
+                        "type": "string"
+                      },
+                      "width": {
+                        "type": "integer"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "contact"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "title",
+                "links"
+              ],
+              "properties": {
+                "label": {
+                  "type": "string",
+                  "description": "Small caps label after the section number"
+                },
+                "title": {
+                  "type": "string",
+                  "description": "White part of the title"
+                },
+                "titleTail": {
+                  "type": "string",
+                  "description": "Grey part of the title, usually starting with a space"
+                },
+                "intro": {
+                  "type": "string"
+                },
+                "pills": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "text"
+                    ],
+                    "properties": {
+                      "text": {
+                        "type": "string"
+                      },
+                      "live": {
+                        "type": "boolean"
+                      }
+                    }
+                  }
+                },
+                "links": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "label",
+                      "value",
+                      "href"
+                    ],
+                    "properties": {
+                      "show": {
+                        "type": "boolean",
+                        "description": "false hides it (default true)"
+                      },
+                      "key": {
+                        "type": "string",
+                        "description": "File name part; defaults to the label"
+                      },
+                      "label": {
+                        "type": "string"
+                      },
+                      "value": {
+                        "type": "string"
+                      },
+                      "href": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "footer"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "title"
+              ],
+              "properties": {
+                "title": {
+                  "type": "string"
+                },
+                "tagline": {
+                  "type": "string"
+                },
+                "mobileTagline": {
+                  "type": "string"
+                },
+                "href": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "image"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "src",
+                "alt"
+              ],
+              "properties": {
+                "src": {
+                  "type": "string"
+                },
+                "mobileSrc": {
+                  "type": "string"
+                },
+                "alt": {
+                  "type": "string"
+                },
+                "href": {
+                  "type": "string"
+                },
+                "width": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "raw"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "content"
+              ],
+              "properties": {
+                "content": {
+                  "oneOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

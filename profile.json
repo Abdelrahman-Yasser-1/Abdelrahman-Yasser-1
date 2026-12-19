@@ -1,0 +1,531 @@
+{
+  "$schema": "./profile.schema.json",
+  "$comment": "Everything on the profile comes from this file. Edit it and push; the workflow rebuilds README.md and assets/. Order of 'sections' = order on the page. Set \"show\": false to hide a section or an item. Section types are documented in docs/editing.md.",
+  "user": "Abdelrahman-Yasser-1",
+  "theme": {
+    "accent": "#80c3ff"
+  },
+  "sections": [
+    {
+      "id": "header",
+      "type": "header",
+      "href": "https://abdelrahman-yasser.vercel.app/",
+      "status": "Open to full-time & freelance",
+      "greeting": "Hi, I'm",
+      "name": "Abdelrahman Yasser",
+      "tagline": "Mobile & software engineer — building apps, SDKs and the systems behind them.",
+      "chips": [
+        "iOS",
+        "Android",
+        "React Native",
+        "SDKs",
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "intro",
+      "type": "typing",
+      "lines": [
+        "Building scalable mobile apps",
+        "Crafting maintainable frontend architectures",
+        "Leveraging AI for engineering productivity",
+        "Always learning · Always shipping"
+      ]
+    },
+    {
+      "id": "links",
+      "type": "badges",
+      "items": [
+        {
+          "label": "Email",
+          "logo": "gmail",
+          "href": "mailto:abdelrahman.yasser.365@gmail.com",
+          "primary": true
+        },
+        {
+          "label": "WhatsApp",
+          "logo": "whatsapp",
+          "href": "https://wa.me/201019347297?text=Hi!%20Let's%20collaborate!"
+        },
+        {
+          "label": "LinkedIn",
+          "logo": "linkedin",
+          "href": "https://www.linkedin.com/in/abdelrahman-yasser-346491197/"
+        },
+        {
+          "label": "Portfolio",
+          "logo": "vercel",
+          "href": "https://abdelrahman-yasser.vercel.app/"
+        },
+        {
+          "label": "Resume",
+          "logo": "readdotcv",
+          "href": "https://flowcv.com/resume/92tbwssbh8"
+        }
+      ]
+    },
+    {
+      "id": "counters",
+      "type": "badges",
+      "items": [
+        {
+          "image": "https://komarev.com/ghpvc/?username=abdelrahman-yasser-1&label=PROFILE+VIEWS&color=121214&labelColor=070708&style=flat-square",
+          "alt": "Profile views",
+          "href": "https://komarev.com/ghpvc/?username=abdelrahman-yasser-1"
+        },
+        {
+          "image": "https://img.shields.io/github/followers/abdelrahman-yasser-1?style=flat-square&label=FOLLOWERS&color=121214&labelColor=070708&logo=github&logoColor=e9e9ec",
+          "alt": "Followers",
+          "href": "https://github.com/abdelrahman-yasser-1?tab=followers"
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "type": "keyvalue",
+      "label": "ABOUT",
+      "title": "The",
+      "titleTail": " engineer",
+      "file": "~/profile.yml",
+      "rows": [
+        {
+          "key": "Name",
+          "value": "Abdelrahman Yasser Fathy"
+        },
+        {
+          "key": "Role",
+          "value": "Software Engineer"
+        },
+        {
+          "key": "Specialisation",
+          "value": "React Native Mobile Engineering"
+        },
+        {
+          "key": "Location",
+          "value": "Egypt · Open to relocation"
+        },
+        {
+          "key": "Experience",
+          "value": "3+ years professional"
+        },
+        {
+          "key": "Philosophy",
+          "value": "Build Fast · Build Clean · Build for Production",
+          "highlight": true
+        }
+      ],
+      "lists": [
+        {
+          "title": "What I bring",
+          "items": [
+            "Ships production-ready mobile apps at scale",
+            "Writes clean, typed, testable code",
+            "Bridges AI tooling into real engineering workflows",
+            "Collaborates across design, product & backend teams"
+          ]
+        },
+        {
+          "title": "Growing in",
+          "items": [
+            "Enterprise architecture",
+            "Native modules & the bridge",
+            "Performance optimisation",
+            "AI agents & workflows"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "type": "projects",
+      "label": "FEATURED WORK",
+      "title": "Selected",
+      "titleTail": " work",
+      "allReposLink": true,
+      "items": [
+        {
+          "repo": "maclean",
+          "show": true,
+          "title": "maclean",
+          "status": "v1.2.2 · Homebrew",
+          "blurb": "Finds the caches that Xcode, simulators, Gradle, npm and other developer tools leave on your Mac, and lets you review them before anything is removed.",
+          "chips": [
+            "macOS",
+            "zsh",
+            "Homebrew",
+            "CLI"
+          ],
+          "preview": [
+            "❯ maclean scan",
+            "Xcode DerivedData|8.4 GB",
+            "Simulator runtimes|5.2 GB",
+            "Gradle caches|2.1 GB"
+          ]
+        },
+        {
+          "repo": "Clustra",
+          "show": true,
+          "title": "Clustra",
+          "status": "Android APK",
+          "blurb": "A map of points of interest that groups nearby markers into clusters, with search, category and rating filters, location tracking and dark mode.",
+          "chips": [
+            "React Native",
+            "TypeScript",
+            "Maps",
+            "Custom hooks"
+          ],
+          "preview": [
+            "❯ Clustra",
+            "places on map|128",
+            "clusters|9",
+            "filter|Cafés, 4★ and up"
+          ]
+        },
+        {
+          "repo": "GitStars",
+          "show": true,
+          "title": "GitStars",
+          "status": "Android APK",
+          "blurb": "Browse the most-starred GitHub repositories, filtered by language and creation date, with cached API responses and a light and dark theme.",
+          "chips": [
+            "React Native",
+            "Redux",
+            "TypeScript",
+            "MMKV"
+          ],
+          "preview": [
+            "❯ top repositories",
+            "language|TypeScript",
+            "created|last 30 days",
+            "per page|50"
+          ]
+        },
+        {
+          "repo": "Meme-Hub-iOS",
+          "show": true,
+          "title": "Meme Hub",
+          "status": "iOS",
+          "blurb": "A native iOS app that loads memes from the Imgflip API and lets you save favourites with a note and a rating, stored on the device with SwiftData.",
+          "chips": [
+            "Swift",
+            "SwiftUI",
+            "SwiftData",
+            "REST"
+          ],
+          "preview": [
+            "❯ MemeHub.app",
+            "GET /get_memes|200 OK",
+            "saved memes|12",
+            "storage|SwiftData"
+          ]
+        },
+        {
+          "repo": "ReactNativeCICD",
+          "show": true,
+          "title": "React Native CI/CD",
+          "blurb": "Pipelines that lint, test, build and distribute a React Native app for Android and iOS on every push, with a documented branching strategy.",
+          "chips": [
+            "React Native",
+            "CI/CD",
+            "Fastlane",
+            "App Center"
+          ],
+          "preview": [
+            "❯ git push origin develop",
+            "lint and test|✓",
+            "build Android and iOS|✓",
+            "send to testers|✓"
+          ]
+        },
+        {
+          "repo": "RN-CICD-Project",
+          "show": true,
+          "title": "RN CI/CD with CircleCI",
+          "blurb": "Beta builds for Android in Docker and iOS on macOS runners, each driven by its own Fastlane lanes and shipped to testers through Firebase.",
+          "chips": [
+            "CircleCI",
+            "Fastlane",
+            "Firebase",
+            "React Native"
+          ],
+          "preview": [
+            "❯ circleci · workflow beta",
+            "beta-android|docker",
+            "beta-ios|macOS",
+            "distribute|Firebase"
+          ]
+        },
+        {
+          "repo": "mockrain",
+          "show": false,
+          "title": "Mockrain",
+          "status": "In development",
+          "blurb": "Runs a local API from an OpenAPI file so you can test how an app behaves under slow responses and failures.",
+          "chips": [
+            "OpenAPI",
+            "Node.js",
+            "TypeScript"
+          ],
+          "preview": [
+            "❯ GET /v1/invoices/42",
+            "status|200 OK",
+            "latency|18 ms",
+            "fault rate|5%"
+          ]
+        },
+        {
+          "repo": "rn-tempo",
+          "show": false,
+          "title": "RN Tempo",
+          "blurb": "Start React Native projects with shared conventions, code generators and environment checks.",
+          "chips": [
+            "React Native",
+            "TypeScript",
+            "Template"
+          ],
+          "preview": [
+            "❯ create-tempo-app",
+            "TypeScript config|✓",
+            "ESLint and Prettier|✓",
+            "env checks|✓"
+          ]
+        },
+        {
+          "repo": "Recipeo",
+          "show": false,
+          "title": "Recipeo",
+          "status": "Live demo",
+          "blurb": "Search recipes from the Spoonacular API or get a random one to try something new.",
+          "chips": [
+            "React",
+            "TanStack Query",
+            "Tailwind CSS"
+          ],
+          "preview": [
+            "❯ search \"pasta\"",
+            "results|48",
+            "random recipe|✓",
+            "deployed|Vercel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "experience",
+      "type": "list",
+      "show": true,
+      "label": "EXPERIENCE",
+      "title": "Built at",
+      "titleTail": " work",
+      "items": [
+        {
+          "title": "Voice and streaming for an AI assistant",
+          "body": "Built a React Native SDK that takes recorded questions, shows answers as they arrive over server-sent events, and lets users play or pause spoken replies.",
+          "show": true
+        },
+        {
+          "title": "Real-time chat for banking apps",
+          "body": "Developed authentication, group management and live messaging for an embeddable chat SDK, and supported integration and user acceptance testing.",
+          "show": true
+        },
+        {
+          "title": "Scheduling in Arabic and English",
+          "body": "Built day, week, month and table views for a sports calendar. When events overlap, users open the group to see every event, even on a small screen.",
+          "show": true
+        }
+      ]
+    },
+    {
+      "id": "expertise",
+      "type": "grid",
+      "label": "CORE EXPERTISE",
+      "title": "What I",
+      "titleTail": " deliver",
+      "items": [
+        {
+          "title": "React Native",
+          "sub": "Production apps"
+        },
+        {
+          "title": "TypeScript",
+          "sub": "Type-safe at scale"
+        },
+        {
+          "title": "State management",
+          "sub": "Redux · Zustand · Context"
+        },
+        {
+          "title": "API integration",
+          "sub": "GraphQL · REST · Firebase"
+        },
+        {
+          "title": "Testing",
+          "sub": "Jest · Detox · RTL"
+        },
+        {
+          "title": "CI/CD",
+          "sub": "Fastlane · GitHub Actions"
+        }
+      ]
+    },
+    {
+      "id": "toolkit",
+      "type": "chips",
+      "label": "TECH ARSENAL",
+      "title": "The",
+      "titleTail": " toolkit",
+      "groups": [
+        {
+          "label": "Mobile & UI",
+          "items": [
+            "React Native",
+            "Expo",
+            "React Navigation",
+            "React",
+            "Tailwind CSS",
+            "Bootstrap",
+            "HTML",
+            "CSS",
+            "Figma"
+          ]
+        },
+        {
+          "label": "Languages",
+          "items": [
+            "TypeScript",
+            "JavaScript",
+            "Java",
+            "Python",
+            "C",
+            "C++",
+            "C#",
+            "R"
+          ]
+        },
+        {
+          "label": "State & data",
+          "items": [
+            "Redux",
+            "Zustand",
+            "TanStack Query",
+            "React Hook Form",
+            "Zod",
+            "GraphQL",
+            "Firebase",
+            "SQLite",
+            "Postman"
+          ]
+        },
+        {
+          "label": "Testing",
+          "items": [
+            "Jest",
+            "Selenium",
+            "Storybook"
+          ]
+        },
+        {
+          "label": "Delivery",
+          "items": [
+            "Git",
+            "GitHub",
+            "Docker",
+            "Azure",
+            "Fastlane",
+            "Gradle",
+            "npm",
+            "Yarn",
+            "Vercel",
+            "Netlify"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "activity",
+      "type": "stats",
+      "label": "ACTIVITY",
+      "title": "GitHub",
+      "titleTail": " activity",
+      "caption": "Commits and streaks, updated live",
+      "cards": [
+        {
+          "src": "https://github-readme-stats.vercel.app/api?username=abdelrahman-yasser-1&show_icons=true&include_all_commits=true&hide=contribs&hide_border=false&border_color=2a2a2e&bg_color=0c0c0e&title_color=f2f2f3&icon_color=b4b4bb&text_color=d6d6da&ring_color=e9e9ec&border_radius=18",
+          "alt": "GitHub stats"
+        },
+        {
+          "src": "https://github-readme-streak-stats.herokuapp.com/?user=abdelrahman-yasser-1&hide_border=false&border=2a2a2e&background=0c0c0e&stroke=2a2a2e&ring=e9e9ec&fire=b4b4bb&currStreakNum=f2f2f3&sideNums=f2f2f3&currStreakLabel=e9e9ec&sideLabels=8f8f96&dates=5d5d63&border_radius=18",
+          "alt": "GitHub streak"
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "label": "CONTACT",
+      "title": "Let's build",
+      "titleTail": " together",
+      "intro": "Open to full-time and freelance roles. Reach out on any channel below.",
+      "pills": [
+        {
+          "text": "Available · Full-time & freelance",
+          "live": true
+        },
+        {
+          "text": "Notice period · 2 months"
+        },
+        {
+          "text": "Citizenship · Egyptian"
+        },
+        {
+          "text": "Open to relocation"
+        }
+      ],
+      "links": [
+        {
+          "key": "email",
+          "label": "Email",
+          "value": "abdelrahman.yasser.365@gmail.com",
+          "href": "mailto:abdelrahman.yasser.365@gmail.com"
+        },
+        {
+          "key": "phone",
+          "label": "Phone",
+          "value": "+20 101 934 7297",
+          "href": "https://wa.me/201019347297?text=Hi!%20Let's%20collaborate!"
+        },
+        {
+          "key": "whatsapp",
+          "label": "WhatsApp",
+          "value": "wa.me/201019347297",
+          "href": "https://wa.me/201019347297?text=Hi!%20Let's%20collaborate!"
+        },
+        {
+          "key": "linkedin",
+          "label": "LinkedIn",
+          "value": "linkedin.com/in/abdelrahman-yasser-346491197",
+          "href": "https://www.linkedin.com/in/abdelrahman-yasser-346491197/"
+        },
+        {
+          "key": "portfolio",
+          "label": "Portfolio",
+          "value": "abdelrahman-yasser.vercel.app",
+          "href": "https://abdelrahman-yasser.vercel.app/"
+        },
+        {
+          "key": "resume",
+          "label": "Resume",
+          "value": "flowcv.com/resume/92tbwssbh8",
+          "href": "https://flowcv.com/resume/92tbwssbh8"
+        }
+      ]
+    },
+    {
+      "id": "footer",
+      "type": "footer",
+      "title": "Thanks for visiting",
+      "tagline": "Build fast · Build clean · Build for production",
+      "mobileTagline": "Build fast · Clean · For production"
+    }
+  ]
+}

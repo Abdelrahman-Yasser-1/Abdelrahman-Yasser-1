@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="438" viewBox="0 0 600 438" role="img" aria-label="GitStars: Browse the most-starred GitHub repositories, filtered by language and creation date, with cached API responses and a light and dark theme. Built with React Native, Redux, TypeScript, MMKV. Android APK.">
+  <defs>
+    <style>
+    .mono { font-family: 'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace; }
+    .display { font-family: 'Poppins', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 700; }
+    .hero { font-family: 'Poppins', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; }
+    .serif { font-family: 'Poppins', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 500; }
+    .light { font-family: 'Poppins', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 300; }
+    .sans { font-family: 'Geist', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .rise { animation: rise 1s cubic-bezier(0.16,1,0.3,1) both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: none } }
+    .blink { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0 } }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.2s cubic-bezier(0.16,1,0.3,1) infinite; }
+    @keyframes pulse { 0% { opacity: .6; transform: scale(1) } 80%, 100% { opacity: 0; transform: scale(2.6) } }
+    .float { animation: float 7s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes float { 50% { transform: translateY(-8px) rotate(-4deg) } }
+    @media (prefers-reduced-motion: reduce) { .rise, .blink, .pulse, .float { animation: none } }
+    </style>
+    <radialGradient id="gv" cx="0" cy="0" r="0.75"><stop offset="0" stop-color="#ffffff" stop-opacity="0.052"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gi" cx="1" cy="1" r="0.7"><stop offset="0" stop-color="#ffffff" stop-opacity="0.027"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#ffffff" fill-opacity="0.07"/></pattern>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <clipPath id="frame"><rect width="600" height="438" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="600" height="438" fill="#121214"/>
+    
+    <rect width="600" height="438" fill="url(#gv)"/>
+    <rect width="600" height="438" fill="url(#gi)"/>
+    <rect x="24" y="24" width="552" height="170" rx="12" fill="#0c0c0e" stroke="#ffffff" stroke-opacity="0.08"/>
+    <line x1="24" y1="54" x2="576" y2="54" stroke="#ffffff" stroke-opacity="0.06"/>
+    <circle cx="42" cy="39" r="4" fill="#ffffff" fill-opacity="0.16"/><circle cx="57" cy="39" r="4" fill="#ffffff" fill-opacity="0.12"/><circle cx="72" cy="39" r="4" fill="#ffffff" fill-opacity="0.08"/>
+    <text x="42" y="80.0" class="mono" font-size="17" fill="#80c3ff">❯<tspan fill="#f2f2f3"> top repositories</tspan><tspan class="blink" fill="#b4b4bb"> _</tspan></text>
+    <text x="42" y="109.8" class="mono" font-size="17" fill="#b4b4bb">language</text>
+    <text x="558" y="109.8" class="mono" font-size="17" fill="#8f8f96" text-anchor="end">TypeScript</text>
+    <text x="42" y="139.5" class="mono" font-size="17" fill="#b4b4bb">created</text>
+    <text x="558" y="139.5" class="mono" font-size="17" fill="#8f8f96" text-anchor="end">last 30 days</text>
+    <text x="42" y="169.3" class="mono" font-size="17" fill="#b4b4bb">per page</text>
+    <text x="558" y="169.3" class="mono" font-size="17" fill="#8f8f96" text-anchor="end">50</text>
+    <text x="32" y="246" class="display" font-size="32" letter-spacing="-1" fill="#f2f2f3">GitStars</text>
+    <text x="568" y="246" class="sans" font-size="26" fill="#e9e9ec" text-anchor="end">↗</text>
+    <rect x="403" y="218" width="125" height="28" rx="14" fill="#80c3ff" fill-opacity="0.1" stroke="#80c3ff" stroke-opacity="0.55"/>
+    <text x="416" y="235" class="mono" font-size="14" letter-spacing="0.6" fill="#80c3ff">Android APK</text>
+    <text x="32" y="286" class="sans" font-size="20" fill="#8f8f96">Browse the most-starred GitHub repositories, filtered</text>
+    <text x="32" y="314" class="sans" font-size="20" fill="#8f8f96">by language and creation date, with cached API</text>
+    <text x="32" y="342" class="sans" font-size="20" fill="#8f8f96">responses and a light and dark theme.</text>
+    <rect x="32" y="376" width="130" height="30" rx="15" fill="none" fill-opacity="1" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="44.0" y="396.0" class="mono" font-size="14" letter-spacing="0.4" fill="#b4b4bb">React Native</text>
+    <rect x="170" y="376" width="68" height="30" rx="15" fill="none" fill-opacity="1" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="182.0" y="396.0" class="mono" font-size="14" letter-spacing="0.4" fill="#b4b4bb">Redux</text>
+    <rect x="246" y="376" width="112" height="30" rx="15" fill="none" fill-opacity="1" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="258.0" y="396.0" class="mono" font-size="14" letter-spacing="0.4" fill="#b4b4bb">TypeScript</text>
+    <rect x="366" y="376" width="59" height="30" rx="15" fill="none" fill-opacity="1" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="378.0" y="396.0" class="mono" font-size="14" letter-spacing="0.4" fill="#b4b4bb">MMKV</text>
+
+  </g>
+  <rect x="0.5" y="0.5" width="599" height="437" rx="19.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+</svg>
