@@ -22,7 +22,7 @@ jobs:
         run: |
           git add -A assets README.md
           if git diff --cached --quiet; then echo "Nothing to update"; exit 0; fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Abdelrahman Yasser"
+          git config user.email "abdelrahman.yasser.365@gmail.com"
           git commit -m "Regenerate profile from profile.json"
           git push
