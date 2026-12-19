@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="438" viewBox="0 0 600 438" role="img" aria-label="RN CI/CD with CircleCI: Beta builds for Android in Docker and iOS on macOS runners, each driven by its own Fastlane lanes and shipped to testers through Firebase. Built with CircleCI, Fastlane, Firebase, React Native.">
+  <defs>
+    <style>
+    .mono { font-family: 'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace; }
+    .display { font-family: 'Poppins', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 700; }
+    .serif { font-family: 'Poppins', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 500; }
+    .sans { font-family: 'Geist', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .rise { animation: rise 1s cubic-bezier(0.16,1,0.3,1) both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: none } }
+    .blink { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { .rise, .blink { animation: none } }
+    </style>
+    <radialGradient id="gv" cx="0" cy="0" r="0.75"><stop offset="0" stop-color="#ffffff" stop-opacity="0.052"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gi" cx="1" cy="1" r="0.7"><stop offset="0" stop-color="#ffffff" stop-opacity="0.027"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#ffffff" fill-opacity="0.07"/></pattern>
+    <clipPath id="frame"><rect width="600" height="438" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="600" height="438" fill="#121214"/>
+    
+    <rect width="600" height="438" fill="url(#gv)"/>
+    <rect width="600" height="438" fill="url(#gi)"/>
+    <rect x="24" y="24" width="552" height="170" rx="12" fill="#0c0c0e" stroke="#ffffff" stroke-opacity="0.08"/>
+    <line x1="24" y1="54" x2="576" y2="54" stroke="#ffffff" stroke-opacity="0.06"/>
+    <circle cx="42" cy="39" r="4" fill="#ffffff" fill-opacity="0.16"/><circle cx="57" cy="39" r="4" fill="#ffffff" fill-opacity="0.12"/><circle cx="72" cy="39" r="4" fill="#ffffff" fill-opacity="0.08"/>
+    <text x="42" y="80" class="mono" font-size="17" fill="#80c3ff">❯<tspan fill="#f2f2f3"> circleci · workflow beta</tspan><tspan class="blink" fill="#b4b4bb"> _</tspan></text>
+    <text x="42" y="109.75" class="mono" font-size="17" fill="#b4b4bb">beta-android</text>
+    <text x="558" y="109.75" class="mono" font-size="17" fill="#8f8f96" text-anchor="end">docker</text>
+    <text x="42" y="139.5" class="mono" font-size="17" fill="#b4b4bb">beta-ios</text>
+    <text x="558" y="139.5" class="mono" font-size="17" fill="#8f8f96" text-anchor="end">macOS</text>
+    <text x="42" y="169.25" class="mono" font-size="17" fill="#b4b4bb">distribute</text>
+    <text x="558" y="169.25" class="mono" font-size="17" fill="#8f8f96" text-anchor="end">Firebase</text>
+    <text x="32" y="246" class="display" font-size="32" letter-spacing="-1" fill="#f2f2f3">RN CI/CD with CircleCI</text>
+    <text x="568" y="246" class="sans" font-size="26" fill="#e9e9ec" text-anchor="end">↗</text>
+    <text x="32" y="286" class="sans" font-size="20" fill="#8f8f96">Beta builds for Android in Docker and iOS on macOS</text>
+    <text x="32" y="314" class="sans" font-size="20" fill="#8f8f96">runners, each driven by its own Fastlane lanes and</text>
+    <text x="32" y="342" class="sans" font-size="20" fill="#8f8f96">shipped to testers through Firebase.</text>
+    <rect x="32" y="376" width="94.4" height="30" rx="15" fill="none" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="44" y="394" class="mono" font-size="14" letter-spacing="0.4" fill="#b4b4bb">CircleCI</text>
+    <rect x="134.4" y="376" width="94.4" height="30" rx="15" fill="none" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="146.4" y="394" class="mono" font-size="14" letter-spacing="0.4" fill="#b4b4bb">Fastlane</text>
+    <rect x="236.8" y="376" width="94.4" height="30" rx="15" fill="none" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="248.8" y="394" class="mono" font-size="14" letter-spacing="0.4" fill="#b4b4bb">Firebase</text>
+    <rect x="339.20000000000005" y="376" width="129.60000000000002" height="30" rx="15" fill="none" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="351.20000000000005" y="394" class="mono" font-size="14" letter-spacing="0.4" fill="#b4b4bb">React Native</text>
+
+  </g>
+  <rect x="0.5" y="0.5" width="599" height="437" rx="19.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+</svg>

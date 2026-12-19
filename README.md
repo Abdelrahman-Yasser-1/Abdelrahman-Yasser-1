@@ -2,6 +2,7 @@
   Identity — "Chrome" (mirrors https://abdelrahman-yasser.vercel.app/)
   void #070708 · abyss #0c0c0e · carbon #121214 · seam #2a2a2e
   bone #f2f2f3 · fog #8f8f96 · mist #5d5d63 · silver #e9e9ec · soft silver #b4b4bb
+  Projects and experience come from profile.json (node scripts/generate.mjs).
   Artwork: ./assets (desktop, 1200px) and ./assets/mobile (phones, 600px),
   switched with <picture> at 700px.
 -->
@@ -37,6 +38,79 @@
   <source media="(max-width: 700px)" srcset="./assets/mobile/about.svg"/>
   <img src="./assets/about.svg" width="100%" alt="About — Abdelrahman Yasser Fathy, Software Engineer specialising in React Native mobile engineering. Egypt, open to relocation. 3+ years professional. Philosophy: Build Fast, Build Clean, Build for Production. What I bring: ships production-ready mobile apps at scale; writes clean, typed, testable code; bridges AI tooling into real engineering workflows; collaborates across design, product and backend teams. Growing in: enterprise architecture; native modules and the bridge; performance optimisation; AI agents and workflows."/>
 </picture>
+
+<!-- Generated from profile.json by scripts/generate.mjs: edit the JSON, not these blocks. -->
+<!-- generated:projects:start -->
+
+<a id="projects"></a>
+
+
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/mobile/projects-head.svg"/>
+  <img src="./assets/projects-head.svg" width="100%" alt="Selected work"/>
+</picture>
+
+<a href="https://github.com/Abdelrahman-Yasser-1/maclean">
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/mobile/project-maclean.svg"/>
+  <img src="./assets/project-maclean.svg" width="100%" alt="maclean: Finds the caches that Xcode, simulators, Gradle, npm and other developer tools leave on your Mac, and lets you review them before anything is removed."/>
+</picture>
+</a>
+
+<a href="https://github.com/Abdelrahman-Yasser-1/Clustra">
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/mobile/project-clustra.svg"/>
+  <img src="./assets/project-clustra.svg" width="100%" alt="Clustra: A map of points of interest that groups nearby markers into clusters, with search, category and rating filters, location tracking and dark mode."/>
+</picture>
+</a>
+
+<a href="https://github.com/Abdelrahman-Yasser-1/GitStars">
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/mobile/project-gitstars.svg"/>
+  <img src="./assets/project-gitstars.svg" width="100%" alt="GitStars: Browse the most-starred GitHub repositories, filtered by language and creation date, with cached API responses and a light and dark theme."/>
+</picture>
+</a>
+
+<a href="https://github.com/Abdelrahman-Yasser-1/Meme-Hub-iOS">
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/mobile/project-meme-hub-ios.svg"/>
+  <img src="./assets/project-meme-hub-ios.svg" width="100%" alt="Meme Hub: A native iOS app that loads memes from the Imgflip API and lets you save favourites with a note and a rating, stored on the device with SwiftData."/>
+</picture>
+</a>
+
+<a href="https://github.com/Abdelrahman-Yasser-1/ReactNativeCICD">
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/mobile/project-reactnativecicd.svg"/>
+  <img src="./assets/project-reactnativecicd.svg" width="100%" alt="React Native CI/CD: Pipelines that lint, test, build and distribute a React Native app for Android and iOS on every push, with a documented branching strategy."/>
+</picture>
+</a>
+
+<a href="https://github.com/Abdelrahman-Yasser-1/RN-CICD-Project">
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/mobile/project-rn-cicd-project.svg"/>
+  <img src="./assets/project-rn-cicd-project.svg" width="100%" alt="RN CI/CD with CircleCI: Beta builds for Android in Docker and iOS on macOS runners, each driven by its own Fastlane lanes and shipped to testers through Firebase."/>
+</picture>
+</a>
+
+<a href="https://github.com/Abdelrahman-Yasser-1?tab=repositories">
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/mobile/projects-all.svg"/>
+  <img src="./assets/projects-all.svg" width="100%" alt="Browse all repositories"/>
+</picture>
+</a>
+
+<!-- generated:projects:end -->
+
+<!-- generated:experience:start -->
+
+<a id="experience"></a>
+
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/mobile/experience.svg"/>
+  <img src="./assets/experience.svg" width="100%" alt="Built at work: Voice and streaming for an AI assistant. Built a React Native SDK that takes recorded questions, shows answers as they arrive over server-sent events, and lets users play or pause spoken replies. Real-time chat for banking apps. Developed authentication, group management and live messaging for an embeddable chat SDK, and supported integration and user acceptance testing. Scheduling in Arabic and English. Built day, week, month and table views for a sports calendar. When events overlap, users open the group to see every event, even on a small screen."/>
+</picture>
+
+<!-- generated:experience:end -->
 
 <a id="expertise"></a>
 

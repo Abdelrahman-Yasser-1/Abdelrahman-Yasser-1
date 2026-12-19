@@ -1,0 +1,118 @@
+{
+  "$comment": "Edit this file, then run `node scripts/generate.mjs` (or just push: the workflow runs it). Section numbers, SVGs and README blocks are regenerated from here.",
+
+  "theme": {
+    "accent": "#80c3ff"
+  },
+
+  "sections": [
+    { "id": "about",      "static": true },
+    { "id": "projects",   "show": true,  "label": "FEATURED WORK", "title": "Selected", "titleTail": " work" },
+    { "id": "experience", "show": true,  "label": "EXPERIENCE",    "title": "Built at", "titleTail": " work" },
+    { "id": "expertise",  "static": true },
+    { "id": "toolkit",    "static": true },
+    { "id": "activity",   "static": true },
+    { "id": "contact",    "static": true }
+  ],
+
+  "allReposLink": true,
+
+  "projects": [
+    {
+      "repo": "maclean",
+      "show": true,
+      "title": "maclean",
+      "status": "v1.2.2 · Homebrew",
+      "blurb": "Finds the caches that Xcode, simulators, Gradle, npm and other developer tools leave on your Mac, and lets you review them before anything is removed.",
+      "chips": ["macOS", "zsh", "Homebrew", "CLI"],
+      "preview": ["❯ maclean scan", "Xcode DerivedData|8.4 GB", "Simulator runtimes|5.2 GB", "Gradle caches|2.1 GB"]
+    },
+    {
+      "repo": "Clustra",
+      "show": true,
+      "title": "Clustra",
+      "status": "Android APK",
+      "blurb": "A map of points of interest that groups nearby markers into clusters, with search, category and rating filters, location tracking and dark mode.",
+      "chips": ["React Native", "TypeScript", "Maps", "Custom hooks"],
+      "preview": ["❯ Clustra", "places on map|128", "clusters|9", "filter|Cafés, 4★ and up"]
+    },
+    {
+      "repo": "GitStars",
+      "show": true,
+      "title": "GitStars",
+      "status": "Android APK",
+      "blurb": "Browse the most-starred GitHub repositories, filtered by language and creation date, with cached API responses and a light and dark theme.",
+      "chips": ["React Native", "Redux", "TypeScript", "MMKV"],
+      "preview": ["❯ top repositories", "language|TypeScript", "created|last 30 days", "per page|50"]
+    },
+    {
+      "repo": "Meme-Hub-iOS",
+      "show": true,
+      "title": "Meme Hub",
+      "status": "iOS",
+      "blurb": "A native iOS app that loads memes from the Imgflip API and lets you save favourites with a note and a rating, stored on the device with SwiftData.",
+      "chips": ["Swift", "SwiftUI", "SwiftData", "REST"],
+      "preview": ["❯ MemeHub.app", "GET /get_memes|200 OK", "saved memes|12", "storage|SwiftData"]
+    },
+    {
+      "repo": "ReactNativeCICD",
+      "show": true,
+      "title": "React Native CI/CD",
+      "blurb": "Pipelines that lint, test, build and distribute a React Native app for Android and iOS on every push, with a documented branching strategy.",
+      "chips": ["React Native", "CI/CD", "Fastlane", "App Center"],
+      "preview": ["❯ git push origin develop", "lint and test|✓", "build Android and iOS|✓", "send to testers|✓"]
+    },
+    {
+      "repo": "RN-CICD-Project",
+      "show": true,
+      "title": "RN CI/CD with CircleCI",
+      "blurb": "Beta builds for Android in Docker and iOS on macOS runners, each driven by its own Fastlane lanes and shipped to testers through Firebase.",
+      "chips": ["CircleCI", "Fastlane", "Firebase", "React Native"],
+      "preview": ["❯ circleci · workflow beta", "beta-android|docker", "beta-ios|macOS", "distribute|Firebase"]
+    },
+    {
+      "repo": "mockrain",
+      "show": false,
+      "title": "Mockrain",
+      "status": "In development",
+      "blurb": "Runs a local API from an OpenAPI file so you can test how an app behaves under slow responses and failures.",
+      "chips": ["OpenAPI", "Node.js", "TypeScript"],
+      "preview": ["❯ GET /v1/invoices/42", "status|200 OK", "latency|18 ms", "fault rate|5%"]
+    },
+    {
+      "repo": "rn-tempo",
+      "show": false,
+      "title": "RN Tempo",
+      "blurb": "Start React Native projects with shared conventions, code generators and environment checks.",
+      "chips": ["React Native", "TypeScript", "Template"],
+      "preview": ["❯ create-tempo-app", "TypeScript config|✓", "ESLint and Prettier|✓", "env checks|✓"]
+    },
+    {
+      "repo": "Recipeo",
+      "show": false,
+      "title": "Recipeo",
+      "status": "Live demo",
+      "blurb": "Search recipes from the Spoonacular API or get a random one to try something new.",
+      "chips": ["React", "TanStack Query", "Tailwind CSS"],
+      "preview": ["❯ search \"pasta\"", "results|48", "random recipe|✓", "deployed|Vercel"]
+    }
+  ],
+
+  "experience": [
+    {
+      "show": true,
+      "title": "Voice and streaming for an AI assistant",
+      "body": "Built a React Native SDK that takes recorded questions, shows answers as they arrive over server-sent events, and lets users play or pause spoken replies."
+    },
+    {
+      "show": true,
+      "title": "Real-time chat for banking apps",
+      "body": "Developed authentication, group management and live messaging for an embeddable chat SDK, and supported integration and user acceptance testing."
+    },
+    {
+      "show": true,
+      "title": "Scheduling in Arabic and English",
+      "body": "Built day, week, month and table views for a sports calendar. When events overlap, users open the group to see every event, even on a small screen."
+    }
+  ]
+}

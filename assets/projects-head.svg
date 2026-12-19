@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="186" viewBox="0 0 1200 186" role="img" aria-label="FEATURED WORK: Selected work">
+  <defs>
+    <style>
+    .mono { font-family: 'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace; }
+    .display { font-family: 'Poppins', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 700; }
+    .serif { font-family: 'Poppins', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 500; }
+    .sans { font-family: 'Geist', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .rise { animation: rise 1s cubic-bezier(0.16,1,0.3,1) both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: none } }
+    .blink { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { .rise, .blink { animation: none } }
+    </style>
+    <radialGradient id="gv" cx="0" cy="0" r="0.75"><stop offset="0" stop-color="#ffffff" stop-opacity="0.052"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gi" cx="1" cy="1" r="0.7"><stop offset="0" stop-color="#ffffff" stop-opacity="0.027"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#ffffff" fill-opacity="0.07"/></pattern>
+    <clipPath id="frame"><rect width="1200" height="186" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="186" fill="#0c0c0e"/>
+    <rect width="1200" height="186" fill="url(#grid)"/>
+    <rect width="1200" height="186" fill="url(#gv)"/>
+    <rect width="1200" height="186" fill="url(#gi)"/>
+    <g class="rise">
+    <text x="56" y="72" class="mono" font-size="13" letter-spacing="3.2" fill="#e9e9ec">(02)</text>
+    <line x1="100" y1="67.3" x2="132" y2="67.3" stroke="#ffffff" stroke-opacity="0.22"/>
+    <text x="144" y="72" class="mono" font-size="13" letter-spacing="3.2" fill="#8f8f96">FEATURED WORK</text>
+  </g>
+  <g class="rise" style="animation-delay:.12s">
+    <text x="54" y="148" class="display" font-size="56" letter-spacing="-2" fill="#f2f2f3">Selected<tspan class="serif" font-size="60" letter-spacing="0" fill="#8f8f96"> work</tspan></text>
+  </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="185" rx="19.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+</svg>
