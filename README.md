@@ -29,7 +29,6 @@
 
 <a href="https://komarev.com/ghpvc/?username=abdelrahman-yasser-1"><img src="https://komarev.com/ghpvc/?username=abdelrahman-yasser-1&label=PROFILE+VIEWS&color=121214&labelColor=070708&style=flat-square" alt="Profile views"/></a>
 <a href="https://github.com/abdelrahman-yasser-1?tab=followers"><img src="https://img.shields.io/github/followers/abdelrahman-yasser-1?style=flat-square&label=FOLLOWERS&color=121214&labelColor=070708&logo=github&logoColor=e9e9ec" alt="Followers"/></a>
-<a href="https://github.com/abdelrahman-yasser-1"><img src="https://img.shields.io/github/stars/abdelrahman-yasser-1?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&label=STARS&color=121214&labelColor=070708&logo=github&logoColor=b4b4bb" alt="Stars"/></a>
 
 
 <a id="about"></a>
@@ -133,7 +132,7 @@
   <img src="./assets/activity.svg" width="100%" alt="GitHub activity"/>
 </picture>
 
-<img width="410" src="https://github-readme-stats.vercel.app/api?username=abdelrahman-yasser-1&show_icons=true&include_all_commits=true&hide_border=false&border_color=2a2a2e&bg_color=0c0c0e&title_color=f2f2f3&icon_color=b4b4bb&text_color=d6d6da&ring_color=e9e9ec&border_radius=18" alt="GitHub stats"/>
+<img width="410" src="https://github-readme-stats.vercel.app/api?username=abdelrahman-yasser-1&show_icons=true&include_all_commits=true&hide=contribs&hide_border=false&border_color=2a2a2e&bg_color=0c0c0e&title_color=f2f2f3&icon_color=b4b4bb&text_color=d6d6da&ring_color=e9e9ec&border_radius=18" alt="GitHub stats"/>
 <img width="410" src="https://github-readme-streak-stats.herokuapp.com/?user=abdelrahman-yasser-1&hide_border=false&border=2a2a2e&background=0c0c0e&stroke=2a2a2e&ring=e9e9ec&fire=b4b4bb&currStreakNum=f2f2f3&sideNums=f2f2f3&currStreakLabel=e9e9ec&sideLabels=8f8f96&dates=5d5d63&border_radius=18" alt="GitHub streak"/>
 
 <a id="contact"></a>
